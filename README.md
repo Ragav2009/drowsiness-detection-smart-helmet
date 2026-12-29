@@ -18,7 +18,7 @@ The system is split into two wirelessly coupled units:
 
 ### Helmet unit (transmitter)
 - **TCRT5000 IR eye-blink sensor** — measures reflected infrared (950 nm) from the eye region to detect eyelid closure
-- **Arduino Nano R3** — signal conditioning, ambient-light calibration, blink-duration timing and packet encoding
+- **ESP32** — signal conditioning, ambient-light calibration, blink-duration timing and packet encoding
 - **Helmet wear switch** — a limit switch in the chin-strap buckle confirms the helmet is worn
 - **Coin vibration motors (×2) + piezo buzzer** — immediate tactile and audible wake-up alert
 - **433 MHz RF transmitter** — sends helmet-worn / normal / drowsiness-alert status to the vehicle
@@ -38,7 +38,7 @@ The system is split into two wirelessly coupled units:
 
 | Component | Function | Specification |
 |---|---|---|
-| Arduino Nano R3 | Real-time processing & timing | ATmega328P, 16 MHz, 5V logic |
+| ESP32 | Real-time processing & timing | Xtensa dual-core, up to 240 MHz, 3.3V logic |
 | TCRT5000 IR module | Non-contact eyelid tracking | 950 nm IR emitter / phototransistor |
 | 433 MHz RF TX/RX pair | Helmet-to-vehicle telemetry | ASK modulation, ~100 m range |
 | Coin vibration motors ×2 | Tactile temple wake-up alert | 3V DC, 12,000 RPM |
