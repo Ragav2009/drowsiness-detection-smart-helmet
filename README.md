@@ -8,7 +8,7 @@ Real-time optical eye-blink monitoring, haptic intervention, and RF vehicle inte
 
 ## Demo
 
-▶️ [Watch the prototype demo video](demo.mp4) — the ESP32 helmet unit with the IR eye-blink sensor mounted on the glasses frame, responding when the sensor is covered (simulating prolonged eye closure).
+▶️ [Watch the prototype demo video](https://ragav2009.github.io/demo.html) — the ESP32 helmet unit with the IR eye-blink sensor mounted on the glasses frame, responding when the sensor is covered (simulating prolonged eye closure). The video file is also in this repo as [demo.mp4](demo.mp4).
 
 ## Overview
 
