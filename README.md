@@ -6,6 +6,10 @@ Real-time optical eye-blink monitoring, haptic intervention, and RF vehicle inte
 
 📄 Full report: [Drowsiness_Smart_Helmet_Report.pdf](Drowsiness_Smart_Helmet_Report.pdf)
 
+## Demo
+
+▶️ [Watch the prototype demo video](demo.mp4) — the ESP32 helmet unit with the IR eye-blink sensor mounted on the glasses frame, responding when the sensor is covered (simulating prolonged eye closure).
+
 ## Overview
 
 Two-wheeler accidents caused by rider fatigue and micro-sleep episodes are a critical road-safety challenge, especially on long-distance and late-night rides. Dashboard camera systems designed for cars don't work for two-wheelers — helmet visors, head motion, glare and power requirements get in the way.
